@@ -15,7 +15,7 @@ An open-world Cairo in the browser. Drive, deliver, get stuck in traffic, get ou
 
 | What | Licence |
 |---|---|
-| Map data (`city.json`, `ground.bin`, `citymap.png`): © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), changed for the game | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); these three files stay under the ODbL |
+| Map data (`city.json`, `ground.bin`, `citymap.png`, `e/`): © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), changed for the game | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); these files stay under the ODbL |
 | three.js | MIT, text in `THREE-LICENSE.txt` |
 | Fonts Cairo, Lalezar, Rakkas, Aref Ruqaa, Changa, Reem Kufi, Lemonada, Marhey, Jomhuria, El Messiri | SIL Open Font License 1.1, texts in `fonts/OFL-LICENSES.txt` |
 

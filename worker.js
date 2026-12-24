@@ -4016,7 +4016,7 @@ vec3 skyFull(vec3 d,float rnd,bool detail){
  if(detail){float m=dot(d,uRealSun);float dsk=smoothstep(.99965,.99978,m);c+=uSunVis*vec3(1.,.86,.66)*(dsk*60.+pow(sat(m),900.)*2.2+pow(sat(m),90.)*.22);}
  vec3 sk=c*cl.a+cl.rgb;
  // khamaseen: the sky is a glowing orange wall, brighter towards the sun
- if(uDust>.004){float L=dot(uSunCol,vec3(.25,.55,.20))*.36+uNight*.022;float b=textureLod(uNoise,d.xz/(abs(d.y)+.45)*.30+uTime*.0035,0.).r*.6+textureLod(uNoise,d.xz/(abs(d.y)+.45)*.95-uTime*.005,0.).r*.4;vec3 du=mix(vec3(1.,.50,.19),vec3(1.,.66,.36),smoothstep(-.05,.8,d.y))*L*(.72+.55*b)*(1.+.9*pow(sat(dot(d,uSunDir)),5.));sk=mix(sk,du,uDust*mix(1.,.80,smoothstep(.2,1.,d.y)));}
+ if(uDust>.004){float L=dot(uSunCol,vec3(.25,.55,.20))*.52+uNight*.022;float b=textureLod(uNoise,d.xz/(abs(d.y)+.45)*.30+uTime*.0035,0.).r*.6+textureLod(uNoise,d.xz/(abs(d.y)+.45)*.95-uTime*.005,0.).r*.4;vec3 du=mix(vec3(1.,.50,.19),vec3(1.,.66,.36),smoothstep(-.05,.8,d.y))*L*(.72+.55*b)*(1.+.9*pow(sat(dot(d,uSunDir)),5.));sk=mix(sk,du,uDust*mix(1.,.80,smoothstep(.2,1.,d.y)));}
  return sk;
 }
 `,qc=`
